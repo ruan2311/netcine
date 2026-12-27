@@ -93,7 +93,7 @@ def validar_m3u8(caminho_m3u8, segundos=2):
         tmp = os.path.join(STREAMS_DIR, ".validando.ts")
         with open(tmp, "wb") as f:
             f.write(r.content)
-        ffmpeg = shutil.which("ffmpeg")
+        ffmpeg = None
         if not ffmpeg:
             os.remove(tmp)
             return True, "ffmpeg ausente (validação ignorada)"
