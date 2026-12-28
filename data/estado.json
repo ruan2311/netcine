@@ -1,5 +1,5 @@
 {
- "atualizacao": 12,
+ "atualizacao": 13,
  "itens": {
   "A14AEMENDA2026DUB": {
    "arquivo": "streams/a-14a-emenda-dublado-hd-1-a14aemenda2026dub.m3u8",
@@ -20,7 +20,7 @@
    "titulo": "A 14ª Emenda - Dublado (HD) 1",
    "url_origem": "https://cardume.lat/a-14a-emenda/",
    "url_serie": "",
-   "validado_em": 12,
+   "validado_em": 13,
    "visto_em": 1
   },
   "A14AEMENDA2026LEG": {
@@ -42,7 +42,7 @@
    "titulo": "A 14ª Emenda - Legendado (HD) 2",
    "url_origem": "https://cardume.lat/a-14a-emenda/",
    "url_serie": "",
-   "validado_em": 12,
+   "validado_em": 13,
    "visto_em": 1
   },
   "ABATDMONTECASSINO2024DUB": {
@@ -64,7 +64,7 @@
    "titulo": "A Batalha de Monte Cassino - Dublado (HD) 1",
    "url_origem": "https://cardume.lat/a-batalha-de-monte-cassino/",
    "url_serie": "",
-   "validado_em": 12,
+   "validado_em": 13,
    "visto_em": 1
   },
   "ABATDMONTECASSINO2024LEG": {
@@ -86,7 +86,7 @@
    "titulo": "A Batalha de Monte Cassino - Legendado (HD) 2",
    "url_origem": "https://cardume.lat/a-batalha-de-monte-cassino/",
    "url_serie": "",
-   "validado_em": 12,
+   "validado_em": 13,
    "visto_em": 1
   }
  },
